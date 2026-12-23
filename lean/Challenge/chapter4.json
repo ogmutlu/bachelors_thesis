@@ -1,0 +1,22 @@
+{
+  "challenge_module": "Challenge.Chapter4",
+  "solution_module": "Doors.Statements",
+  "theorem_names": [
+    "Doors.majority_satisfies",
+    "Doors.reaches_flipping_differences",
+    "Doors.twoSatReconfiguration_mem_P",
+    "Doors.squaredDoorReconfiguration_mem_P",
+    "Doors.variableFlipTwoSat_mem_P",
+    "Doors.squaredDoorReplacement_mem_P",
+    "Doors.twoOptionReplacement_mem_P",
+    "Doors.doorReplacement_mem_PSPACE",
+    "Doors.doorReplacement_pspaceComplete",
+    "Doors.doorReconfiguration_pspaceComplete",
+    "Doors.axisDoorReplacement_pspaceComplete"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

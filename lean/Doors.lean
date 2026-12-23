@@ -1,0 +1,12 @@
+import Doors.Geometry
+import Doors.Placement
+import Doors.Motion
+import Doors.Triangles
+import Doors.Library
+import Doors.Problems
+import Doors.Hypotheses
+import Doors.Statements
+import Doors.Open.Statements
+import Doors.Tests
+import Doors.Gadgets.And
+import Doors.Gadgets.Placement

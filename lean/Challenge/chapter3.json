@@ -1,0 +1,16 @@
+{
+  "challenge_module": "Challenge.Chapter3",
+  "solution_module": "Doors.Statements",
+  "theorem_names": [
+    "Doors.doorPlacement_mem_NP",
+    "Doors.doorPlacement_npComplete",
+    "Doors.axisDoorPlacement_npComplete",
+    "Doors.squaredDoorPlacement_mem_P",
+    "Doors.twoOptionPlacement_mem_P"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

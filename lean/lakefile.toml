@@ -1,0 +1,24 @@
+name = "doors"
+version = "0.1.0"
+defaultTargets = ["Doors"]
+
+[leanOptions]
+autoImplicit = false
+relaxedAutoImplicit = false
+pp.unicode.fun = true
+
+# Complexity classes, reductions and source problems. Pinned to one commit; bump together with
+# `lean-toolchain`. Mathlib and cslib come transitively through its own pins.
+[[require]]
+name = "cslib-frontier"
+git = "https://github.com/cslib-community/complexitylib"
+rev = "cfdec39f4119a9873365b7635a6af9388aa8eb21"
+
+[[lean_lib]]
+name = "Doors"
+allowNonModules = true
+
+# Statements without proofs, one file per chapter. Not a default target, because they use `sorry`.
+[[lean_lib]]
+name = "Challenge"
+allowNonModules = true

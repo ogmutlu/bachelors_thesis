@@ -1,0 +1,14 @@
+{
+  "challenge_module": "Challenge.Chapter6",
+  "solution_module": "Doors.Statements",
+  "theorem_names": [
+    "Doors.Real.realTriangularDoorPlacement_mem_existsR",
+    "Doors.Real.planarETRInv_existsRHard",
+    "Doors.Real.realTriangularDoorPlacement_existsRComplete"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

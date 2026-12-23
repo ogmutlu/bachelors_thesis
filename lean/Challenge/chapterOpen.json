@@ -1,0 +1,24 @@
+{
+  "challenge_module": "Challenge.Open",
+  "solution_module": "Doors.Open.Statements",
+  "theorem_names": [
+    "Doors.Motion.pullOpenDoors_npComplete",
+    "Doors.Motion.pullOpenDoors_squared_mem_P",
+    "Doors.Motion.pullOpenDoors_circular_mem_P",
+    "Doors.Motion.push_closing_useless",
+    "Doors.Motion.pull_closing_useless",
+    "Doors.Motion.pull_closing_helps",
+    "Doors.Motion.pushOpenCloseDoors_npComplete",
+    "Doors.Motion.pullOpenCloseDoors_squared_mem_P",
+    "Doors.Motion.pullOpenCloseDoors_circular_mem_P",
+    "Doors.Motion.pushOpenCloseDoors_mem_PSPACE'",
+    "Doors.Motion.pullOpenCloseDoors_mem_PSPACE'",
+    "Doors.Motion.pushPullOpenCloseDoors_mem_PSPACE'",
+    "Doors.Motion.openCloseDoorsFrom_mem_PSPACE"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

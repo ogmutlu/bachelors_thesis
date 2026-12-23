@@ -1,0 +1,17 @@
+{
+  "challenge_module": "Challenge.Chapter5",
+  "solution_module": "Doors.Statements",
+  "theorem_names": [
+    "Doors.Motion.pushOpenDoors_mem_NP",
+    "Doors.Motion.pushOpenDoors_npComplete",
+    "Doors.Motion.pushOpenDoors_legal_npComplete",
+    "Doors.Motion.pushPullOpenDoors_npComplete",
+    "Doors.Motion.pullOpenDoors_mem_NP",
+    "Doors.Motion.planarThreeColoring_npHard"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}
