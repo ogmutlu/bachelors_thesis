@@ -7,7 +7,7 @@ The [thesis](On_the_Computational_Complexity_of_Doors.pdf) studies puzzles about
 | Problem | Result |
 |---|---|
 | Place doors so that they don't interfere | NP-complete, but in P for doors that open as squares |
-| Reverse a door that is already placed | PSPACE-complete, but in P for doors that open as squares |
+| Rearrange already placed doors so that they don't interfere | PSPACE-complete, but in P for doors that open as squares |
 | Find a path by pushing, or by pushing and pulling, doors open | NP-complete |
 | Place triangular doors that can shift and rotate | ∃ℝ-complete |
 
